@@ -25,7 +25,7 @@ body {
 
 main {
   min-height: 50vh;
-  padding: 2rem;
+  padding: clamp(0.75rem, 4vw, 4rem);
   margin: 0 auto;
 }
 
@@ -112,12 +112,13 @@ ul.nav-links {
 
 ol {
   list-style-type: decimal-leading-zero;
-  padding-left: 2rem;
+  padding-left: 2.75rem;
   margin-bottom: 2rem;
 
   & > li {
-    line-height: 1.75;
-    padding-left: 0.5rem;
+    line-height: 1.5;
+    padding-left: 0.25rem;
+    padding-bottom: 1rem;
   }
 
   & > li::marker {
